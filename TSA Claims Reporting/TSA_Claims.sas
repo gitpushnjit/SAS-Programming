@@ -61,10 +61,10 @@ data tsa.claims_cleaned;
 	/*Clean Disposition column*/
 	if Disposition in ('-', '') then
 		Disposition="Unknown";
-	else if Dispostion='losed: Contractor Claim' then
-		Dispostion='Closed:Contractor Claim';
-	else if Dispostion='Closed: Canceled' then
-		Dispostion='Closed:Canceled';
+	else if Disposition='losed: Contractor Claim' then
+		Disposition='Closed:Contractor Claim';
+	else if Disposition='Closed: Canceled' then
+		Disposition='Closed:Canceled';
 
 	/*Clean Claim_Type column*/
 	if Claim_Type in ('-', '') then
